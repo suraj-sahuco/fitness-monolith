@@ -26,7 +26,7 @@ public class User {
     private String firstName;
     private String lastName;
 
-    // ✅ ROLE FIELD (important)
+    //  ROLE FIELD (important)
     @Enumerated(EnumType.STRING)
     private UserRole role = UserRole.USER;
 
@@ -44,11 +44,11 @@ public class User {
     @JsonIgnore
     private List<Recommendation> recommendations = new ArrayList<>();
 
-    // 🔹 No Args Constructor
+    //  No Args Constructor
     public User() {
     }
 
-    // 🔹 All Args Constructor (WITH ROLE)
+    //  All Args Constructor (WITH ROLE)
     public User(String id, String email, String password, String firstName, String lastName,
                 UserRole role,
                 LocalDateTime createdAt, LocalDateTime updatedAt,
@@ -66,7 +66,7 @@ public class User {
         this.recommendations = recommendations;
     }
 
-    // 🔹 Simple Constructor (useful for register)
+    //  Simple Constructor (useful for register)
     public User(String email, String password, String firstName, String lastName, UserRole role) {
         this.email = email;
         this.password = password;
@@ -75,7 +75,7 @@ public class User {
         this.role = role;
     }
 
-    // 🔹 Getters & Setters
+    //  Getters & Setters
 
     public String getId() { return id; }
     public void setId(String id) { this.id = id; }

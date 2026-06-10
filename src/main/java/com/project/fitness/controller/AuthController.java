@@ -43,6 +43,8 @@ public class AuthController {
     @PostMapping("/login")
     public ResponseEntity<LoginResponse> login(@RequestBody LoginRequest loginRequest) {
         Authentication authentication;
+        System.out.println(loginRequest.getEmail());
+        System.out.println(loginRequest.getPassword());
         try {
             User user = userService.authenticate(loginRequest);
             String token=jwtUtils.generateToken(user.getId(),user.getRole().name());
@@ -53,6 +55,7 @@ public class AuthController {
             e.printStackTrace();
             return ResponseEntity.status(401).build();
         }
+
 
     }
 

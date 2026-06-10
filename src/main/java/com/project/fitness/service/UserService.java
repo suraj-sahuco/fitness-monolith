@@ -26,7 +26,7 @@ public class UserService {
 
     public UserResponse register(RegisterRequest request) {
 
-        // ✅ role fix
+        // role fix
         UserRole role = request.getRole() != null
                 ? request.getRole()
                 : UserRole.USER;
@@ -37,7 +37,7 @@ public class UserService {
                 passwordEncoder.encode(request.getPassword()),
                 request.getFirstName(),
                 request.getLastName(),
-                role,   // ✅ fixed
+                role,   // fixed
                 null,
                 null,
                 new ArrayList<>(),
@@ -57,7 +57,7 @@ public class UserService {
         response.setCreatedAt(user.getCreatedAt());
         response.setUpdatedAt(user.getUpdatedAt());
 
-        // ❌ password intentionally not returned
+        // password intentionally not returned
 
         return response;
     }

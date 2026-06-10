@@ -61,7 +61,7 @@ public class OpenApiConfig {
                                 .name("Apache 2.0")
                                 .url("https://Google.com")))
 
-                // 🔥 ADD THIS PART
+                // ADD THIS PART
                 .addSecurityItem(new SecurityRequirement().addList(securitySchemeName))
 
                 .components(new Components()

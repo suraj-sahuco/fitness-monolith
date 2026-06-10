@@ -12,7 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-@Entity // DB table banega
+@Entity
 public class Activity {
 
     @Id
@@ -150,7 +150,7 @@ public class Activity {
         this.recommendations = recommendations;
     }
 
-    // 🔹 toString (@Data ka part)
+    //  toString (@Data ka part)
     @Override
     public String toString() {
         return "Activity{" +
